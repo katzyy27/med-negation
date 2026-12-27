@@ -1,0 +1,33 @@
+Datasets/
+data/
+*.dcm
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+.env
+results/raw/
+
+# local/private material
+CITI RECORDS/
+CXR-Retrieve_paper.pdf
+
+# Local setup/router artifacts
+setup_project.sh
+router_tool_test.txt
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.env
