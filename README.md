@@ -12,7 +12,7 @@
 </p>
 
 <p>
-  <strong>Khitiz Sahoo</strong> · <strong>Kothuru Srinivasulu</strong><br>
+  <strong>Khitiz Sahoo</strong><br>
   <sub>Department of Computer Science and Engineering, Central University of Karnataka</sub>
 </p>
 
